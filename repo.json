@@ -1,0 +1,77 @@
+{
+  "repo": "NUC-Desktop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "NUC Desktop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for NUC Desktop (8 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "nuc"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/NUC/NUC10",
+      "slug": "intel-nuc10i7fnh-efi",
+      "title_en": "Intel NUC10i7FNH",
+      "folder": "Intel-NUC10i7FNH",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/NUC/NUC5",
+      "slug": "intel-nuc5i7ryb-efi",
+      "title_en": "Intel NUC5i7RYB",
+      "folder": "Intel-NUC5i7RYB",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/NUC/NUC6",
+      "slug": "intel-nuc6i5syb-efi",
+      "title_en": "Intel NUC6i5SYB",
+      "folder": "Intel-NUC6i5SYB",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/NUC/NUC7",
+      "slug": "intel-nuc7i5bnh-efi",
+      "title_en": "Intel NUC7i5BNH",
+      "folder": "Intel-NUC7i5BNH",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/NUC/NUC8 冥王峡谷",
+      "slug": "intel-nuc8i7hvk-efi",
+      "title_en": "Intel NUC8 Hades Canyon (NUC8i7HVK)",
+      "folder": "Intel-NUC8-Hades-Canyon-NUC8i7HVK",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/NUC/NUC8 普罗沃峡谷",
+      "slug": "nuc8-pro-nuc8v5pnk-efi",
+      "title_en": "Intel NUC8 Pro NUC8v5PNK",
+      "folder": "Intel-NUC8-Pro-NUC8v5PNK",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/NUC/NUC8 豆子峡谷",
+      "slug": "intel-nuc8i5behs-efi",
+      "title_en": "Intel NUC8i5BEHS",
+      "folder": "Intel-NUC8i5BEHS",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/NUC/NUC9",
+      "slug": "intel-nuc9-extreme-efi",
+      "title_en": "Intel NUC9 Extreme",
+      "folder": "Intel-NUC9-Extreme",
+      "version": "1.0.8"
+    }
+  ]
+}
