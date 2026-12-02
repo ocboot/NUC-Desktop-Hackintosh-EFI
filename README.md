@@ -17,14 +17,14 @@
 
 ## Supported Models
 
-- **Intel NUC10i7FNH** — [EFI Download](https://github.com/ocboot/NUC-Desktop-Hackintosh-EFI/releases/download/latest/Intel-NUC10i7FNH-EFI.7z) · [Details](https://ocboot.com/intel-nuc10i7fnh-efi/)
-- **Intel NUC5i7RYB** — [EFI Download](https://github.com/ocboot/NUC-Desktop-Hackintosh-EFI/releases/download/latest/Intel-NUC5i7RYB-EFI.7z) · [Details](https://ocboot.com/intel-nuc5i7ryb-efi/)
-- **Intel NUC6i5SYB** — [EFI Download](https://github.com/ocboot/NUC-Desktop-Hackintosh-EFI/releases/download/latest/Intel-NUC6i5SYB-EFI.7z) · [Details](https://ocboot.com/intel-nuc6i5syb-efi/)
-- **Intel NUC7i5BNH** — [EFI Download](https://github.com/ocboot/NUC-Desktop-Hackintosh-EFI/releases/download/latest/Intel-NUC7i5BNH-EFI.7z) · [Details](https://ocboot.com/intel-nuc7i5bnh-efi/)
-- **Intel NUC8 Hades Canyon (NUC8i7HVK)** — [EFI Download](https://github.com/ocboot/NUC-Desktop-Hackintosh-EFI/releases/download/latest/Intel-NUC8-Hades-Canyon-NUC8i7HVK-EFI.7z) · [Details](https://ocboot.com/intel-nuc8i7hvk-efi/)
-- **Intel NUC8 Pro NUC8v5PNK** — [EFI Download](https://github.com/ocboot/NUC-Desktop-Hackintosh-EFI/releases/download/latest/Intel-NUC8-Pro-NUC8v5PNK-EFI.7z) · [Details](https://ocboot.com/nuc8-pro-nuc8v5pnk-efi/)
-- **Intel NUC8i5BEHS** — [EFI Download](https://github.com/ocboot/NUC-Desktop-Hackintosh-EFI/releases/download/latest/Intel-NUC8i5BEHS-EFI.7z) · [Details](https://ocboot.com/intel-nuc8i5behs-efi/)
-- **Intel NUC9 Extreme** — [EFI Download](https://github.com/ocboot/NUC-Desktop-Hackintosh-EFI/releases/download/latest/Intel-NUC9-Extreme-EFI.7z) · [Details](https://ocboot.com/intel-nuc9-extreme-efi/)
+- **Intel NUC10i7FNH** — [EFI Download](https://github.com/ocboot/NUC-Desktop-Hackintosh-EFI/releases/download/latest/Intel-NUC10i7FNH-EFI.7z) · [Details](https://ocboot.com/intel-nuc10i7fnh-hackintosh-efi/)
+- **Intel NUC5i7RYB** — [EFI Download](https://github.com/ocboot/NUC-Desktop-Hackintosh-EFI/releases/download/latest/Intel-NUC5i7RYB-EFI.7z) · [Details](https://ocboot.com/intel-nuc5i7ryb-hackintosh-efi/)
+- **Intel NUC6i5SYB** — [EFI Download](https://github.com/ocboot/NUC-Desktop-Hackintosh-EFI/releases/download/latest/Intel-NUC6i5SYB-EFI.7z) · [Details](https://ocboot.com/intel-nuc6i5syb-hackintosh-efi/)
+- **Intel NUC7i5BNH** — [EFI Download](https://github.com/ocboot/NUC-Desktop-Hackintosh-EFI/releases/download/latest/Intel-NUC7i5BNH-EFI.7z) · [Details](https://ocboot.com/intel-nuc7i5bnh-hackintosh-efi/)
+- **Intel NUC8 Hades Canyon (NUC8i7HVK)** — [EFI Download](https://github.com/ocboot/NUC-Desktop-Hackintosh-EFI/releases/download/latest/Intel-NUC8-Hades-Canyon-NUC8i7HVK-EFI.7z) · [Details](https://ocboot.com/intel-nuc8i7hvk-hackintosh-efi/)
+- **Intel NUC8 Pro NUC8v5PNK** — [EFI Download](https://github.com/ocboot/NUC-Desktop-Hackintosh-EFI/releases/download/latest/Intel-NUC8-Pro-NUC8v5PNK-EFI.7z) · [Details](https://ocboot.com/nuc8-pro-nuc8v5pnk-hackintosh-efi/)
+- **Intel NUC8i5BEHS** — [EFI Download](https://github.com/ocboot/NUC-Desktop-Hackintosh-EFI/releases/download/latest/Intel-NUC8i5BEHS-EFI.7z) · [Details](https://ocboot.com/intel-nuc8i5behs-hackintosh-efi/)
+- **Intel NUC9 Extreme** — [EFI Download](https://github.com/ocboot/NUC-Desktop-Hackintosh-EFI/releases/download/latest/Intel-NUC9-Extreme-EFI.7z) · [Details](https://ocboot.com/intel-nuc9-extreme-hackintosh-efi/)
 
 ## Installation Guide
 
